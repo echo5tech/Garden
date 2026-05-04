@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npx --version)",
+      "Bash(npx --yes create-next-app@latest \"D:/ClaudeApps/Garden\" --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --use-npm --turbopack --yes)",
+      "Bash(npx --yes create-next-app@latest \"D:/ClaudeApps/garden-scaffold\" --typescript --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --use-npm --turbopack --yes)",
+      "Bash(shopt -s dotglob)",
+      "Bash(mv D:/ClaudeApps/garden-scaffold/* D:/ClaudeApps/Garden/)",
+      "Bash(rmdir D:/ClaudeApps/garden-scaffold)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "WebFetch(domain:permapeople.org)",
+      "WebFetch(domain:phzmapi.org)",
+      "Bash(git restore *)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
+    ]
+  }
+}

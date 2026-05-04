@@ -11,7 +11,11 @@
       "Bash(npm install *)",
       "Bash(npm run *)",
       "WebFetch(domain:permapeople.org)",
-      "WebFetch(domain:phzmapi.org)"
+      "WebFetch(domain:phzmapi.org)",
+      "Bash(git restore *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(gh auth *)"
     ]
   }
 }
